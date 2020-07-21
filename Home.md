@@ -1,1 +1,1 @@
-![visigodos](https://i.imgur.com/qFktTCZ.jpg | width=300)
+![visigodos](https://i.imgur.com/qFktTCZ.jpg =300x300)
